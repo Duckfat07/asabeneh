@@ -110,3 +110,14 @@ print(sweets)
 sweets.append('candy')
 print(sweets)
 
+# inserting items into a list
+flavors = ['vanilla', 'chocolate', 'strawberry']
+flavors.insert(2, 'cookie') # places cookie between chocolate and strawberry
+print(flavors)
+flavors.insert(1, 'mango') # number indicates placement
+print(flavors)
+
+# removing items from a list 
+classes = ['writing', 'math', 'BEPP', 'French', 'WH1010']
+classes.remove('writing')
+print(classes) 
