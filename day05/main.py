@@ -121,3 +121,12 @@ print(flavors)
 classes = ['writing', 'math', 'BEPP', 'French', 'WH1010']
 classes.remove('writing')
 print(classes) 
+
+# removing items using pop() method
+appliances = ['oven', 'microwave', 'fridge']
+appliances.pop() # when no index is specified, pop removes the last item
+print(appliances)
+
+ice_cream = ['vanilla', 'chocolate' , 'cookies and cream']
+ice_cream.pop(1) 
+print(ice_cream)
