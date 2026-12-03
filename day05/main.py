@@ -130,3 +130,25 @@ print(appliances)
 ice_cream = ['vanilla', 'chocolate' , 'cookies and cream']
 ice_cream.pop(1) 
 print(ice_cream)
+
+# removing items using del
+cheese = ['swiss', 'brie', 'cheddar', 'camembert']
+del cheese[0]
+print(cheese)
+
+# clear method, empties the list
+drinks = ['tea', 'coffee', 'matcha', 'latte']
+drinks.clear()
+print(drinks)
+
+# copying a list
+schools = ['Penn', 'Princeton', 'Harvard', 'Yale']
+schools_copy = schools.copy()
+print(schools_copy)
+
+# Joining lists
+other_schools = ["Columbia","Brown","Dartmouth","Cornell"] 
+ivy_league = schools + other_schools # using plus operator
+print(ivy_league) 
+
+
