@@ -146,9 +146,17 @@ schools = ['Penn', 'Princeton', 'Harvard', 'Yale']
 schools_copy = schools.copy()
 print(schools_copy)
 
-# Joining lists
+# Joining lists, the + operator is one way to do this
 other_schools = ["Columbia","Brown","Dartmouth","Cornell"] 
 ivy_league = schools + other_schools # using plus operator
-print(ivy_league) 
+print(ivy_league)
+
+# the extend method is another way to do this
+supermarkets = ['Wegmans', 'Whole Foods', 'Kroegers']
+more_grocers = ['Erewhon', 'shoprite']
+supermarkets.extend(more_grocers) # no need to create another variable here, supermarkets is the extended list
+print(supermarkets)
+
+
 
 

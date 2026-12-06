@@ -79,3 +79,47 @@ diff_tween_first_and_last_name_letters = nem1 - nim1
 print(nem + ' ' + nim)
 
 print('Your first name is', diff_tween_first_and_last_name_letters, 'letters longer than your last name')
+
+# boolean type conversion
+print(bool(0)) # false
+print(bool(x)) # true
+print(bool([])) # false
+print(bool("the truth")) # true
+
+# list, set, and tuple conversions
+my_list = [1,2,3,4]
+as_tuple = tuple(my_list)
+print("List to Tuple:", as_tuple)
+
+as_set = set(my_list)
+print("List to Set", as_set)
+back_to_list = list(as_set)
+print("Set to List:", back_to_list)
+
+# quick way to deduplicate a tuple
+unique_tuple = tuple(set((10, 20, 20, 30))) # sets only hold unique values, which is why deduplication happens
+print('Deduplicated tuple:', unique_tuple) # (10, 20, 30)
+
+# converting to a dictionary
+pairs = [('a', 1), ('b', 2), ('c', 3)]
+from_pairs = dict(pairs) 
+print(from_pairs)
+
+# converting to dict from two separate lists, keys and values
+keys = ['name', 'age', 'city']
+values = ['Jordan', 21, 'Philadelphia']
+from_zip = dict(zip(keys,values))
+print(from_zip)
+
+print('Hello', 'World', sep='-', end='!\n')
+
+print(abs(-10)) # absolute value, prints 10
+print(round(3.14, 2)) # 3.14, rounds to two decimal places
+numbers = [2, 7, 86, 110, 32, 21, 66, 12]
+print(max(numbers)) # 110
+print(min(numbers)) # 2
+print(sum(numbers)) # adds them all together
+print(pow(2,3)) # 8 (2 to the power of 3)
+print(divmod(17, 5)) #(3,2) -> quotient, remainder
+print(divmod(12, 3)) #(4,0)
+print(min(9, 8, 12)) 
