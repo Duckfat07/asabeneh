@@ -157,6 +157,46 @@ more_grocers = ['Erewhon', 'shoprite']
 supermarkets.extend(more_grocers) # no need to create another variable here, supermarkets is the extended list
 print(supermarkets)
 
+McClelland = ['sushi','chicken bowl','udon']
+Houston = ['taverna','bento','34th']
+McClelland.extend(Houston)
+print('Foods at McClelland and Houston:', McClelland)
 
+# count method, returns number of times an item appears in a list
+fruits = ['banana', 'banana', 'banana', 'orange', 'mango']
+num_banana = fruits.count('banana')
+num_orange = fruits.count('orange')
+print(num_banana + num_orange)
+
+# index method
+ages = [22, 23, 67, 85, 88, 96, 23, 21, 17, 23]
+print(ages.index(23))
+num_age = ages.count(23)
+print(num_age + ages.index(23))
+
+# reversing a list
+list = ['wow', 'stupid', 'are', 'you']
+list.reverse()
+print(list)
+
+# sorting list items
+nba_teams = ['Knicks', 'Clippers', 'Celtics', 'Lakers']
+nba_teams.sort() # ascending alphabetical order
+print(nba_teams)
+nba_teams.sort(reverse=True) # descending alphabetical order
+print(nba_teams)
+
+# sorted() returns the ordered list without modifying the original list example
+print(sorted(nba_teams))
+# reverse order
+nba_teams = sorted(nba_teams,reverse=True)
+print(nba_teams)
+
+#exercises of day05
+companies = ['apple', 'microsoft','nvidia', 'tesla','IBM']
+print(len(companies))
+print(companies[0])
+print(companies[2])
+print(companies[4])
 
 
