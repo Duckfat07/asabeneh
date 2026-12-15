@@ -192,11 +192,44 @@ print(sorted(nba_teams))
 nba_teams = sorted(nba_teams,reverse=True)
 print(nba_teams)
 
-#exercises of day05
+# exercises of day05
 companies = ['apple', 'microsoft','nvidia', 'tesla','IBM']
 print(len(companies))
 print(companies[0])
 print(companies[2])
 print(companies[4])
 
+# adding items to a list
+companies.append('google')
+print(companies)
+print(companies[-1])
+
+# list review
+# making a list
+dwelling_places = ['house', 'mansion', 'apartment','studio']
+print(dwelling_places)
+print(len(dwelling_places))
+# positive indexing, first term is index 0
+print(dwelling_places[0])
+second_dwelling = dwelling_places[1]
+print(second_dwelling)
+# negative indexing, -1 refers to the last item, -2 refers to the second last item
+awesome_men = ['Jesus','Abraham Lincoln','Alexander the Great']
+print(awesome_men[-1]) # should print Alexander the Great
+the_GOAT = awesome_men[-3]
+print(the_GOAT) 
+# unpacking list items
+# method 1
+ice_creams = ['vanilla', 'chocolate', 'mint chip', 'cookies and cream']
+one, two, *rest = ice_creams
+print(one)
+print(two)
+print(rest)
+# method 2
+
+# method 3
+smash_bro_characters = ['mega man', 'ganondorf','mario', 'luigi','peach','bowser','ike','little mac','sonic']
+mm, gando, *nintendo, ikey, boxer, hedgehog = smash_bro_characters
+print(nintendo)
+print(ikey)
 
