@@ -226,6 +226,10 @@ print(one)
 print(two)
 print(rest)
 # method 2
+first, second, third, *rest, tenth = [1,2,3,4,5,6,7,8,9,10]
+print(first)
+print(rest)
+print(tenth)
 
 # method 3
 smash_bro_characters = ['mega man', 'ganondorf','mario', 'luigi','peach','bowser','ike','little mac','sonic']
@@ -233,3 +237,60 @@ mm, gando, *nintendo, ikey, boxer, hedgehog = smash_bro_characters
 print(nintendo)
 print(ikey)
 
+# slicing items from a list 
+# using a range of positive indexing 
+grocery_list = ['eggs','bread','yogurt','milk','beef','chicken']
+dairy = grocery_list[2:3] # does not include the first index
+every_second_item = grocery_list[::2] # step size of 2 
+# using negative indexing
+food_taste = ['salty', 'sweet', 'spicy', 'umami']
+all_tastes = food_taste[-4:] # returns all fruits
+first_three = food_taste[-3:-1] # it does not include the last index
+reverse_food_tastes = food_taste[::-1] # egative step will take the list in reverse order
+
+# modifying lists, lists are mutable
+food = ['ham','chicken wings','quail eggs','noodles']
+food[0] = 'roast beef' # this should replace the first term
+food[2] = 'cottage cheese' # this should replace the third term
+food[-1] = 'rice'
+print(food)
+last_index = len(food) - 1
+food[last_index] = 'dumplings'
+print(food)
+
+# checking items in a list, use the in operator
+best_of_tv = ['The Wire', 'Breaking Bad','Seinfeld', 'Curb Your Enthusiasm']
+does_exist = 'The Wire' in best_of_tv
+print(does_exist)
+
+# adding items to a list, use .append()
+water = ['tap', 'still', 'sparkling']
+water.append('seltzer')
+print(water)
+
+# inserting items in a list, use .inset() method
+shoes = ['sneakers','loafers', 'sandals']
+shoes.insert(2, 'low-tops')
+print(shoes)
+
+# removing items in a list
+NJ_cities = ['Ramsey','Morristown','Palisades Park','Trenton', 'Newark', 'Camden', 'Princeton']
+print(NJ_cities)
+NJ_cities.remove('Princeton')
+print(NJ_cities)
+NJ_cities.pop(0)
+print(NJ_cities)
+del NJ_cities[0:2]
+print(NJ_cities)
+
+# clearing list items
+presidents = ['Andrew Johnson', 'Donald Trump','Joe Biden']
+print(presidents)
+presidents.clear()
+print(presidents)
+
+# copying lists
+athletes = ['jordan', 'lebron', 'woods', 'williams', 'dempsey', 'donovan']
+team_usa = athletes.copy()
+print(athletes.copy())
+print(team_usa)
