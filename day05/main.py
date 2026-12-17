@@ -294,3 +294,59 @@ athletes = ['jordan', 'lebron', 'woods', 'williams', 'dempsey', 'donovan']
 team_usa = athletes.copy()
 print(athletes.copy())
 print(team_usa)
+
+# joining lists
+# + plus operator
+retailers = ['Costco', 'BJ\'s','Sam\'s Club']
+print(retailers)
+mall_shops = ['Nike','Adidas','HomeGoods','J.Crew']
+print(mall_shops)
+*rest, three, four = mall_shops
+print('The sports stores at the mall are:', rest)
+stores = retailers + mall_shops
+print(stores)
+
+# .extend() method
+fast_food = ['McDonald\'s', 'Burger King','Popeyes','KFC']
+more_chains = ['Chipotle', 'Panera', 'Cava']
+fast_food.extend(more_chains)
+print('food chains:', fast_food)
+
+# counting items in a list
+item1 = 'driver'
+golf_clubs = ['driver', 'hybrid', '8 iron', 'putter']
+print(golf_clubs.count(item1))
+ages = [18, 17, 25, 30, 29, 24, 18, 24, 24, 25, 24, 36, 24]
+print(ages.count(24))
+
+# finding the index of an item within a list
+fruits = ['kiwi', 'grapes', 'orange', 'strawberry']
+num1 = fruits.index('grapes')
+print(num1)
+
+# reverse method - reverses the order of the list
+fruits.reverse()
+print(fruits)
+
+# sorting
+numbers = [1, 10, 23, 42, 11, 4, 84, 54, 39]
+letters = ['a', 'v', 'm', 'e', 'r', 'g','z','e','g','p','l' ]
+numbers.sort()
+letters.sort()
+print(numbers)
+print(letters)
+numbers.sort(reverse=True)
+print(numbers)
+letters.sort(reverse=True)
+print(letters)
+# python automatically puts capital words before lowercase words like "Zebra" will be placed before "apple" so it becomes necessary to a key in the sort method paranthesis
+words = ['Zebra', 'apple', 'cart', 'Tea', 'boxer','Yoga']
+words.sort()
+print(words)
+words.sort(key=str.lower)
+print(words)
+
+# sorted() method returns the ordered list without modifying the original list example, which means that in the print statement you can use the sorted() method
+candy = ['twix', 'kitkat', 'warheads','startbursts','bueno','cadbury']
+print(sorted(candy))
+
