@@ -43,3 +43,6 @@ print(type(False)) # boolean, type() only takes 1 or 3 arguments.
 print(type({'food':'Kimchi', 'appliance':'oven', 'show':'The Wire'})) # dictionary, uses curly brackets
 print(type(('blue','black', 3.14, 'gray', 'yellow', 1))) # tuple, utilizes rounded brackets
 
+print(6//7) 
+print(6%7)
+print(6**5)
