@@ -1,2 +1,2 @@
 # learning30dayspython
-Starting the learning process of python! 
+yeah.. i'm learning python 
