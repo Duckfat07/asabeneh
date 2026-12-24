@@ -33,3 +33,13 @@ print(fruits)
 print('kiwi' in fruits)
 print('apple' in fruits)
 
+# joining tuples
+tropical_fruits = ('mango', 'pineapple','banana', 'dragonfruit')
+stone_fruits = ('cherries', 'peaches', 'plums', 'dates')
+fruits = tropical_fruits + stone_fruits
+print(fruits)
+
+# deleting tuples
+flowers = ('rose','hydrangea','orchid','sunflower')
+del flowers
+print(flowers) 
