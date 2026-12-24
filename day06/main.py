@@ -43,3 +43,4 @@ print(fruits)
 flowers = ('rose','hydrangea','orchid','sunflower')
 del flowers
 print(flowers) 
+
