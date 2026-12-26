@@ -22,3 +22,66 @@ def generate_full_name():
     full_name = first_name + space + last_name
     return full_name
 print(generate_full_name())
+
+# function with parameters
+# you can set different data types as parameters (number, string, boolean,list, tuple, dictionary, or set as parameters)
+def greetings(name):
+    message = name + ', welcome to Python for Everyone!'
+    return message
+print(greetings('Asabeneh')) # calling the function, with 'Asabeneh' = name
+
+# function examples
+def add_ten(num):
+    ten = 10
+    return num + ten
+print(add_ten(90))
+
+def square_number(x):
+    return x * x
+print(square_number(2))
+
+def area_of_circle(r):
+    PI = 3.14
+    area = PI * r ** 2
+    return area
+print(area_of_circle)
+
+def sum_of_numbers(n):
+    total = 0
+    for i in range(n+1):
+        total+=i
+    return total
+print(sum_of_numbers(10))
+print(sum_of_numbers(100))
+
+def generate_full_name (first_name, last_name):
+    space = ' '
+    full_name = first_name + space + last_name
+    return full_name
+print('Full Name: ', generate_full_name('Asabeneh', 'Yetayeh'))
+
+def sum_two_numbers(num_one, num_two):
+    sum = num_one + num_two
+    return sum
+print('Sum of two numbers: ', sum_two_numbers(1, 9))
+
+def calculate_age(current_year, birth_year): 
+    age = current_year - birth_year
+    return age
+print('Age: ', calculate_age(2021, 1819))
+
+def weight_of_object(mass, gravity):
+    weight = str(mass * gravity)+ 'N'
+    return weight
+print('Weight of an object in Newtons: ', weight_of_object(100, 9,81)) 
+
+def print_fullname(firstname, lastname): 
+    space = ' '
+    full_name = firstname + space + lastname
+    print(full_name)
+print_fullname(first_name = 'Asabeneh', lastname = 'Yetayeh')
+
+def add_two_numbers(num1, num2):
+    total = num1 + num2
+    return total
+print(add_two_numbers(num2 = 3, num1 = 2))
