@@ -51,8 +51,8 @@ def sum_of_numbers(n):
     for i in range(n+1):
         total+=i
     return total
-print(sum_of_numbers(10))
-print(sum_of_numbers(100))
+print(sum_of_numbers(10)) # 55
+print(sum_of_numbers(100)) # 5050
 
 def generate_full_name (first_name, last_name):
     space = ' '
@@ -64,6 +64,7 @@ def sum_two_numbers(num_one, num_two):
     sum = num_one + num_two
     return sum
 print('Sum of two numbers: ', sum_two_numbers(1, 9))
+print(sum_two_numbers(2,3))
 
 def calculate_age(current_year, birth_year): 
     age = current_year - birth_year
@@ -73,15 +74,35 @@ print('Age: ', calculate_age(2021, 1819))
 def weight_of_object(mass, gravity):
     weight = str(mass * gravity)+ 'N'
     return weight
-print('Weight of an object in Newtons: ', weight_of_object(100, 9,81)) 
+print('Weight of an object in Newtons: ', weight_of_object(100, 9.81)) 
 
 def print_fullname(firstname, lastname): 
     space = ' '
     full_name = firstname + space + lastname
     print(full_name)
-print_fullname(first_name = 'Asabeneh', lastname = 'Yetayeh')
+print_fullname(firstname = 'Asabeneh', lastname = 'Yetayeh')
 
 def add_two_numbers(num1, num2):
     total = num1 + num2
     return total
 print(add_two_numbers(num2 = 3, num1 = 2))
+print(add_two_numbers(10, 12))
+
+# returning a boolean
+def is_even(n):
+    if n % 2 == 0:
+        return True #return stops further execution of the function
+    return False
+print(is_even(10)) # True
+print(is_even(7)) # False
+
+# returning a list
+def find_even_numbers(n):
+    evens = []
+    for i in range(n+1):
+        if i % 2 == 0:
+            evens.append(i)
+    return evens
+print(find_even_numbers(10))
+
+# function with default parameters
