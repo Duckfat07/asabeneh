@@ -106,3 +106,87 @@ def find_even_numbers(n):
 print(find_even_numbers(10))
 
 # function with default parameters
+def greetings(name = 'Peter'):
+    message = name + ', welcome to Python!'
+    return message 
+print(greetings)
+print(greetings(name = 'Asabeneh'))
+print(greetings('Asabeneh'))
+
+def generate_full_name(first_name = 'john', last_name = 'calzone'):
+    space = ' '
+    full_name = first_name + space + last_name
+    return full_name
+print(generate_full_name())
+print(generate_full_name('David', 'Smith'))
+print(generate_full_name(first_name = 'David', last_name = 'Smith'))
+
+def calculate_age(birth_year, current_year = 2021):
+    age = current_year - birth_year
+    return age
+print('Age: ', calculate_age(1821))
+print('Age: ', calculate_age(birth_year = 1821, current_year = 2022))
+print('Age: ', calculate_age(1821, 2022)) 
+print('Age: ', calculate_age(2008))
+
+def weight_of_object(mass, gravity = 9.81):
+    weight = str(mass * gravity)+ 'N' # value has to be changed to a string first
+    return weight
+print('Weight of an object in Newtons: ', weight_of_object(100))
+print('Weight of an object in Newtons on the surface of the moon: ', weight_of_object(100, 1.62))
+
+# arbitrary number of arguments
+# if we do not know th enumber of arguments we pass to our function, we can create a function which can take an arbitrary number of arguments by adding * before the parameter name
+def sum_all_nums(*nums):
+    total = 0 
+    for num in nums:
+        total += num # same as total = total + num
+    return total
+print(sum_all_nums(2,3,5)) # 10
+
+def generate_groups(team, *args):
+    print(team)
+    for i in args:
+        print(i)
+generate_groups('Athletico Madrid', 'Javier Molina', 'Lee Kang In', 'Jonathan David', 'Alex Baena')
+
+# dictionary unpacking
+# you can call a function which has named arguments using a dictionary with matching key names
+# you do so using **
+def greet(name, location):
+    print("Hi there", name, "how is the weather in", location, "?")
+greet('Punxsatawney Phil', 'Punxsatawney')
+greet('Jaden', 'New York')
+greet(name = 'Samuel', location = 'Weekapaug, Rhode Island')
+
+my_dict = {'name':'john','location':'Boston'}
+greet(**my_dict)
+
+# arbitrary number of named arguments
+# you can define a function to accept an arbitrary number of named arguments
+def arbitrary_named_args(**args):
+    print("i received an arbitrary number of arguments, totaling", len(args))
+    print("They are provided as a dictionary in my function:", type(args))
+    print("Let's print them:")
+    for k, v in args.items(): # this simply loops through every key-value pair in the dictionary
+        print(" * key:", k, "value:", v)
+# calling the function
+arbitrary_named_args(
+    first_name="Ethan",
+    last_name="Kim",
+    age="18",
+    university="Penn"
+)
+
+
+person = {"name":"Ethan", "age":18}
+for k, v in person.items():
+    print(k, v)
+
+# function as a parameter of another function
+def square_number(n):
+    return n ** n
+def do_something(f, x):
+    return f(x)
+print(do_something(square_number, 3)) # 27
+
